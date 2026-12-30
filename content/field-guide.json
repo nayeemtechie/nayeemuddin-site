@@ -1,0 +1,67 @@
+{
+  "title": "Learn AI, one skill at a time",
+  "description": "Eight topics in a sensible order, with things to read, things to try and a way to check yourself.",
+  "intro": "This is the order I’d learn it in if I started again. Read a little, try the demo, then see if you can do what the check says. I’m still filling it in, and it says so where something isn’t written yet.",
+  "skills": [
+    {
+      "name": "How models work",
+      "check": "You can explain to a colleague why a fluent answer can still be wrong.",
+      "links": [
+        "understanding-llm-how-it-works",
+        "tokenization",
+        "transformers-attention"
+      ]
+    },
+    {
+      "name": "Finding the right context",
+      "check": "When an answer is bad, you can tell whether the search or the model failed.",
+      "links": [
+        "lab/hybrid-search",
+        "vector-search-ann-hnsw",
+        "why-filtering-breaks-hnsw",
+        "the-accuracy-booster-demystifying-cross-encoder-reranking"
+      ]
+    },
+    {
+      "name": "Agents and tools",
+      "check": "You know which steps should be ordinary code, and which need a person’s approval.",
+      "links": [
+        "lab/agent-reliability"
+      ]
+    },
+    {
+      "name": "Proving it works",
+      "check": "You can say whether a better test score is real or just luck.",
+      "links": [
+        "lab/ai-evals"
+      ]
+    },
+    {
+      "name": "Security and trust",
+      "check": "You can describe what happens when a document your AI reads contains hostile instructions.",
+      "links": []
+    },
+    {
+      "name": "Cost and speed",
+      "check": "You can estimate a monthly bill, and say what you’d change first to lower it.",
+      "links": [
+        "lab/ai-feature-cost"
+      ]
+    },
+    {
+      "name": "The software around it",
+      "check": "You can sketch how an application is put together, and say what each part is for.",
+      "links": [
+        "saas-architecture",
+        "mach-architecture",
+        "rest-vs-graphql",
+        "sql-vs-nosql"
+      ]
+    },
+    {
+      "name": "Choosing where AI belongs",
+      "check": "You can name a problem that plain software solves better than AI, and explain why.",
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "nayeemuddin-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "marked": "15.0.12" }
+}

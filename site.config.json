@@ -1,0 +1,36 @@
+{
+  "url": "https://nayeemuddin.com",
+  "name": "Nayeemuddin Mohammed",
+  "shortName": "Nayeem",
+  "linkedin": "https://www.linkedin.com/in/nayeemuddinm/",
+  "github": "https://github.com/nayeemtechie",
+  "projects": [
+    {
+      "id": "ai",
+      "name": "AI Pulse",
+      "url": "https://ai.nayeemuddin.com/",
+      "feed": "https://ai.nayeemuddin.com/feed.xml",
+      "rhythm": "Every day",
+      "about": "What changed in Claude, ChatGPT, Gemini and the rest, with a verdict on whether you need to act.",
+      "built": "A scheduled AI agent drafts each edition as structured data. Automated checks reject weak sources, old news and repeats before anything is published."
+    },
+    {
+      "id": "retail",
+      "name": "Commerce Intelligence Radar",
+      "url": "https://ecommerce-personalization-radar.netlify.app/",
+      "feed": "https://ecommerce-personalization-radar.netlify.app/feed.xml",
+      "rhythm": "Every week",
+      "about": "The week in retail technology, from AI shopping to the warehouse, and why each story matters.",
+      "built": "A research pipeline matches claims to the exact words of an official source. Every story carries a label showing how it was sourced, and a person approves each edition."
+    }
+  ],
+  "redirects": {
+    "onlineeasypay-arrives-on-the-online-shopping-platform-shoponline-com": "composable-commerce",
+    "launches-surge-investors-seek-alternatives-to-the-industrys-biggest-names": "mach-architecture",
+    "contact": "about",
+    "category/search-science": "articles",
+    "category/ai": "articles",
+    "category/saas": "articles",
+    "category/retail-tech": "articles"
+  }
+}
